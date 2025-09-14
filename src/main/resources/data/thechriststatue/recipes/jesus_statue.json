@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "DWD",
+    " W "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "D": { "item": "minecraft:diamond" },
+    "W": { "item": "minecraft:oak_planks" }
+  },
+  "result": {
+    "item": "thechriststatue:jesus_statue",
+    "count": 1
+  }
+}
